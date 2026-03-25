@@ -1,0 +1,13 @@
+order_id,customer_id,customer_name,product,category,quantity,price,order_date,city,payment_mode,revenue
+1001,C001,Amit Sharma,Laptop,Electronics,1,55000,2024-01-05,Mumbai,UPI,55000
+1002,C002,Priya Verma,Mouse,Electronics,2,700,2024-01-06,Pune,Credit Card,1400
+1003,C003,Rahul Patil,Office Chair,Furniture,1,4500,2024-01-07,Nashik,Debit Card,4500
+1004,C004,Neha Singh,Notebook,Stationery,5,100,2024-01-07,Delhi,Cash,500
+1005,C005,Vikas Rao,Mobile,Electronics,1,20000,2024-01-08,Hyderabad,UPI,20000
+1006,C006,Sneha Kulkarni,Desk,Furniture,1,7000,2024-01-09,Pune,Credit Card,7000
+1007,C007,Arjun Mehta,Pen,Stationery,10,20,2024-01-10,Mumbai,Cash,200
+1008,C008,Kiran Joshi,Tablet,Electronics,1,15000,2024-01-10,Nagpur,Debit Card,15000
+1009,C009,Pooja Nair,Printer,Electronics,1,8000,2024-01-11,Chennai,UPI,8000
+1010,C010,Rohan Das,Book,Stationery,3,300,2024-01-12,Kolkata,Cash,900
+1011,C011,Anjali More,Laptop,Electronics,1,60000,2024-01-13,Pune,Credit Card,60000
+1012,C012,Manish Yadav,Desk Lamp,Furniture,2,1200,2024-01-14,Jaipur,Debit Card,2400
